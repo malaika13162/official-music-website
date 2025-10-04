@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MALA!KA — Official Site</title>
+  <meta name="description" content="MALA!KA — music, gigs, merch, and news." />
+  <meta property="og:title" content="MALA!KA — Official Site" />
+  <meta property="og:description" content="Music, gigs, merch, and news." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/17.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0a0a0c; --bg-2:#0f0f15; --card:#12121a; --fg:#f1f1f7; --muted:#a9a9b6;
+      --brand:#d4af37; --brand-2:#c0262d;
+      --ring:rgba(212,175,55,.5); --border:rgba(255,255,255,.08);
+      --shadow:0 20px 60px rgba(0,0,0,.45); --radius:18px;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{
+      margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;color:var(--fg);
+      background:
+        radial-gradient(1200px 800px at 10% -10%, rgba(212,175,55,.18), transparent 60%),
+        radial-gradient(900px 700px at 110% 10%, rgba(192,38,45,.20), transparent 55%),
+        linear-gradient(180deg,#0a0a0c,#120e12 60%, #0b0a0a);
+    }
+    a{color:inherit;text-decoration:none} img{max-width:100%;display:block}
+    .container{max-width:1120px;margin:0 auto;padding:0 20px}
+    .pill{display:inline-flex;align-items:center;gap:.35rem;padding:.35rem .7rem;border:1px solid rgba(212,175,55,.35);border-radius:999px;color:#e6e6ef;font-size:.78rem}
+    .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.05rem;border-radius:14px;border:1px solid var(--border);background:linear-gradient(180deg,#1b1b27,#161624);box-shadow:var(--shadow);cursor:pointer}
+    .btn.primary{background:linear-gradient(180deg,#d4af37,#b68b2d);border-color:transparent;color:#221a0a}
+    .btn.ghost{background:transparent;color:#f1f1f7}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+    .card h3{margin:0 0 6px} .meta{color:var(--muted);font-size:.9rem}
+    .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .grid-2{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+    @media(max-width:980px){.grid-2{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}}
+    @media(max-width:640px){.cards{grid-template-columns:1fr}}
+    header{position:sticky;top:0;z-index:40;background:rgba(10,10,12,.6);backdrop-filter:blur(10px) saturate(140%);border-bottom:1px solid var(--border)}
+    .nav{height:68px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:800;letter-spacing:.04em;display:flex;align-items:center;gap:.6rem}
+    .brand em{font-family:"Playfair Display",serif;font-weight:700;font-style:normal;color:var(--brand)}
+    .links{display:flex;gap:18px} .links a{opacity:.9} .links a:hover{opacity:1;color:var(--brand)}
+    .menu-btn{display:none}
+    @media(max-width:820px){.links{display:none}.menu-btn{display:inline-flex;padding:.45rem .65rem;border:1px solid var(--border);border-radius:12px}}
+    .drawer{display:none;position:fixed;inset:68px 0 0 auto;background:#0d0d13;border-left:1px solid var(--border);padding:20px;z-index:50}
+    .drawer a{display:block;padding:12px;border-radius:12px} .drawer a:hover{background:rgba(255,255,255,.06)} .drawer.open{display:block}
+    .hero{padding:80px 0 36px}
+    .kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;color:var(--muted)}
+    h1{font-size:clamp(2.2rem,6.2vw,4rem);line-height:1.02;margin:.2rem 0 .7rem}
+    .lead{color:#d8d8e6;max-width:50ch}
+    .cover{border-radius:var(--radius);overflow:hidden;border:1px solid var(--border)}
+    section{padding:56px 0;border-top:1px solid var(--border)} section h2{font-size:1.7rem;margin:0 0 16px}
+    .timeline{position:relative;padding-left:24px}
+    .timeline:before{content:"";position:absolute;left:7px;top:4px;bottom:4px;width:2px;background:linear-gradient(180deg,var(--brand),transparent)}
+    .t{position:relative;padding:14px 16px;margin:8px 0;border:1px solid var(--border);border-radius:12px;background:#101018}
+    .t:before{content:"";position:absolute;left:-19px;top:18px;width:10px;height:10px;border-radius:50%;background:#d4af37;box-shadow:0 0 0 4px rgba(212,175,55,.18)}
+    footer{padding:28px 0;color:var(--muted);text-align:center;border-top:1px solid var(--border)}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+    .spacer{height:2px;background:linear-gradient(90deg,var(--brand),var(--brand-2));opacity:.4;border-radius:999px;margin:18px 0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">MALA!KA <em>official</em></div>
+      <nav class="links" aria-label="primary">
+        <a href="#music">Music</a>
+        <a href="#news">News</a>
+        <a href="#gigs">Gigs</a>
+        <a href="#merch">Merch</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+    </div>
+    <div id="mobileMenu" class="drawer" role="dialog" aria-modal="true" aria-label="Mobile Menu">
+      <a href="#music" onclick="closeMenu()">Music</a>
+      <a href="#news" onclick="closeMenu()">News</a>
+      <a href="#gigs" onclick="closeMenu()">Gigs</a>
+      <a href="#merch" onclick="closeMenu()">Merch</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+    </div>
+  </header>
+
+  <div class="container hero">
+    <div class="grid-2">
+      <div>
+        <div class="kicker">New & Upcoming</div>
+        <h1>MALA!KA</h1>
+        <p class="lead">Singer–songwriter. Dive into the music, shows, and drops — all in one place.</p>
+        <div class="row" style="gap:10px;margin-top:16px;flex-wrap:wrap">
+          <a class="btn primary" href="#music">Listen now</a>
+          <a class="btn" href="#news">Read news</a>
+        </div>
+        <p class="meta" style="margin-top:10px">Upcoming: <strong>New single — 24 Oct 2025</strong> • Launch gig — 26 Oct 2025, Manchester</p>
+      </div>
+      <div class="cover" aria-hidden="true">
+        <img src="assets/17.jpg" alt="MALA!KA portrait"/>
+      </div>
+    </div>
+  </div>
+
+  <div class="spacer container" aria-hidden="true"></div>
+
+  <section id="music">
+    <div class="container">
+      <h2>Music</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Artist — Spotify</h3>
+          <p class="meta">Follow MALA!KA on Spotify</p>
+          <iframe style="width:100%;height:352px;border:0;border-radius:12px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" src="https://open.spotify.com/embed/artist/5HJmTUMknerEH1r8TBqQKN"></iframe>
+        </div>
+        <div class="card">
+          <div class="row"><h3>Next Single</h3><span class="pill">24 Oct 2025</span></div>
+          <p class="meta">Pre-save is live soon. Be first to hear it.</p>
+          <div class="row" style="gap:10px;margin-top:10px">
+            <a class="btn primary" href="#" id="presave">Pre save</a>
+            <a class="btn ghost" href="#news">See announcement</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <h2>News</h2>
+      <div id="newsList" class="cards" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="gigs">
+    <div class="container">
+      <h2>Gigs</h2>
+      <div class="timeline" id="gigsList"></div>
+      <p class="meta" style="margin-top:12px">Want automatic listings? Add a Songkick/Bandsintown link in News.</p>
+    </div>
+  </section>
+
+  <section id="merch">
+    <div class="container">
+      <h2>Merch</h2>
+      <div class="cards" id="merchGrid"></div>
+      <p class="meta" style="margin-top:12px">Merch TBA — check back soon.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Bookings / Press</h3>
+          <p class="meta">Email: <a href="mailto:malaikagondalmusic@gmail.com">malaikagondalmusic@gmail.com</a></p>
+          <p class="meta">Instagram: <a href="https://instagram.com/malaika.gondal" target="_blank" rel="noopener">@malaika.gondal</a></p>
+        </div>
+        <div class="card">
+          <h3>Join the list</h3>
+          <p class="meta">Get new music, gigs, and drops to your inbox.</p>
+          <form action="#" method="post" onsubmit="event.preventDefault(); alert('Thanks for subscribing! (Connect a real form when ready)')">
+            <label class="sr-only" for="email">Email</label>
+            <div class="row">
+              <input id="email" name="email" type="email" required placeholder="you@example.com" style="flex:1;padding:.95rem 1rem;border-radius:12px;border:1px solid var(--border);background:#151521;color:#fff" />
+              <button class="btn" type="submit">Subscribe</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="year"></span> MALA!KA · All rights reserved.</div>
+  </footer>
+
+  <script id="DATA">
+    const DATA = {
+      news: [
+        { title: "New Single — 24 Oct", date: "2025-10-24", body: "Brand new track drops everywhere on 24 October. Pre-save link coming soon!", link: "#", cta: "Pre save" },
+        { title: "Single Launch Gig — Manchester", date: "2025-10-26", body: "Join me at Lock 91 (Manchester) for the single launch show.", link: "https://www.skiddle.com/whats-on/Manchester/Lock-91/MALAKA-single-launch-show/41388128/", cta: "Tickets" },
+        { title: "EP Out Now: At the Cafe", date: "2025-05-11", body: "My 5-song EP is out now.", link: "#music", cta: "Listen" }
+      ],
+      gigs: [
+        { date: "2025-10-26", city: "Manchester", venue: "Lock 91", note: "Single launch show", tickets: "https://www.skiddle.com/whats-on/Manchester/Lock-91/MALAKA-single-launch-show/41388128/" }
+      ],
+      merch: [ ]
+    }
+  </script>
+
+  <script>
+    const byDateDesc = (a,b)=> new Date(b.date) - new Date(a.date)
+
+    // nav drawer
+    const menuBtn = document.getElementById('menuBtn')
+    const mobileMenu = document.getElementById('mobileMenu')
+    function closeMenu(){ mobileMenu.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false') }
+    window.closeMenu = closeMenu
+    menuBtn?.addEventListener('click',()=>{ const open=mobileMenu.classList.toggle('open'); menuBtn.setAttribute('aria-expanded',open?'true':'false') })
+
+    // year
+    document.getElementById('year').textContent = new Date().getFullYear()
+
+    // NEWS
+    const newsEl = document.getElementById('newsList')
+    DATA.news.sort(byDateDesc).forEach(n=>{
+      const card = document.createElement('article')
+      card.className = 'card'
+      card.innerHTML = `
+        <h3>${n.title}</h3>
+        <div class="meta">${new Date(n.date).toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})}</div>
+        <p>${n.body}</p>
+        ${n.link?`<a class="btn" href="${n.link}">${n.cta||'Read more'}</a>`:''}`
+      newsEl.appendChild(card)
+    })
+
+    // GIGS
+    const gigsEl = document.getElementById('gigsList')
+    DATA.gigs.sort(byDateDesc).forEach(g=>{
+      const soon = (new Date(g.date) - new Date())/(1000*60*60*24) < 14
+      const wrap = document.createElement('div')
+      wrap.className = 't'
+      wrap.innerHTML = `
+        <div class="row">
+          <div>
+            <strong>${g.city}</strong> — ${g.venue}
+            <div class="meta">${new Date(g.date).toLocaleDateString(undefined,{weekday:'short',year:'numeric',month:'short',day:'numeric'})}</div>
+          </div>
+          ${soon?'<span class="pill">soon</span>':''}
+        </div>
+        ${g.note?`<p class="meta" style="margin:.3rem 0 0">${g.note}</p>`:''}
+        ${g.tickets?`<a class="btn" style="margin-top:10px" href="${g.tickets}" target="_blank" rel="noopener">Tickets</a>`:''}`
+      gigsEl.appendChild(wrap)
+    })
+
+    // MERCH
+    const merchEl = document.getElementById('merchGrid')
+    if(!DATA.merch.length){
+      const empty = document.createElement('div')
+      empty.className = 'card'
+      empty.innerHTML = `<h3>Merch dropping soon</h3><p class="meta">Sign up above to get notified when it lands.</p>`
+      merchEl.appendChild(empty)
+    } else {
+      DATA.merch.forEach(m=>{
+        const card = document.createElement('article')
+        card.className = 'card'
+        card.innerHTML = `
+          <img src="${m.img}" alt="${m.name}" style="width:100%;height:220px;object-fit:cover;border-radius:12px;margin-bottom:10px"/>
+          <div class="row"><h3>${m.name}</h3><span class="pill">${m.price}</span></div>
+          <a class="btn" href="${m.url}" target="_blank" rel="noopener">Buy</a>`
+        merchEl.appendChild(card)
+      })
+    }
+  </script>
+</body>
+</html>
